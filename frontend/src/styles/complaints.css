@@ -1,0 +1,22 @@
+.page {
+  width: 100%;
+}
+
+.title {
+  font-size: 34px;
+  color: var(--heading);
+  margin-bottom: 30px;
+}
+
+.complaints-layout {
+  display: grid;
+  grid-template-columns: 1.4fr 1fr;
+  gap: 25px;
+}
+
+.card {
+  background: white;
+  border-radius: 16px;
+  padding: 25px;
+  box-shadow: var(--shadow);
+}
